@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniVA-Verse · Universal Video Agents</title>
+<meta name="description" content="UniVA-Verse: open, agentic systems that plan, call tools, remember and collaborate to understand, generate, edit and produce video end to end, from a single request to a finished film.">
+<meta property="og:title" content="UniVA-Verse · Universal Video Agents">
+<meta property="og:description" content="Open universal video agents: from a single request to a finished film.">
+<meta property="og:image" content="https://univa-verse.github.io/assets/hero.webp">
+<meta name="theme-color" content="#0a0618">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="UniVA-Verse home">
+      <img src="assets/logo.png" alt="" width="36" height="36">
+      <span>UniVA<span class="grad">-Verse</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#pipeline">Pipeline</a>
+      <a href="#reel">Reel</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="rec" aria-hidden="true"><i></i>REC <span class="tc" data-timecode>00:00:00:00</span></div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker mono"><span class="dot"></span>Research series · Universal video agents</p>
+      <h1 class="title"><span class="grad">UniVA-Verse</span>: Universal Video Agents</h1>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="lede">Open, agentic systems that <b>plan</b>, <b>call tools</b>, <b>remember</b> and <b>collaborate</b> to understand, generate, edit and produce video end to end, from a single request to a finished film.</p>
+          <div class="cta">
+            <a class="btn btn-solid" href="#works">Explore the works</a>
+            <a class="btn btn-ghost" href="https://univa.online/" target="_blank" rel="noopener">Visit univa.online ↗</a>
+          </div>
+          <dl class="meters mono" aria-label="Series at a glance">
+            <div><dt>Works</dt><dd>02</dd></div>
+            <div><dt>Stack</dt><dd>Open source</dd></div>
+            <div><dt>Protocol</dt><dd>MCP-native</dd></div>
+          </dl>
+        </div>
+
+        <figure class="monitor">
+          <div class="monitor-bar mono" aria-hidden="true">
+            <span>CAM A · MASTER</span><span>1536 × 1024</span>
+          </div>
+          <img src="assets/hero.webp" width="1536" height="1024" alt="Neon illustration of a studio control room in which a request flows through planning, tool and memory panels into a cinema screen.">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="pipeline" id="pipeline" aria-labelledby="pipe-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono sec-tag">Signal chain</span>
+        <h2 id="pipe-h">One request in, one film out</h2>
+      </div>
+      <ol class="chain">
+        <li class="node" style="--c:#22d3ee">
+          <span class="mono step">01 / Request</span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="24" rx="6"/><path d="M14 34 L12 42 L22 34"/><path d="M14 20h20M14 26h12"/></svg>
+          <h3>Request</h3>
+          <p>A story, an ad brief or an edit, written in plain words.</p>
+        </li>
+        <li class="node" style="--c:#6a5cff">
+          <span class="mono step">02 / Plan</span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="14" height="10" rx="2"/><rect x="28" y="6" width="14" height="10" rx="2"/><rect x="6" y="32" width="14" height="10" rx="2"/><rect x="28" y="32" width="14" height="10" rx="2"/><path d="M13 16v16M35 16v16M20 11h8M20 37h8"/></svg>
+          <h3>Plan</h3>
+          <p>Shots, storyboard and tool calls, open to review.</p>
+        </li>
+        <li class="node" style="--c:#a855f7">
+          <span class="mono step">03 / Tools</span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="7"/><circle cx="24" cy="6" r="3"/><circle cx="24" cy="42" r="3"/><circle cx="6" cy="24" r="3"/><circle cx="42" cy="24" r="3"/><path d="M24 9v8M24 31v8M9 24h8M31 24h8"/></svg>
+          <h3>Tools</h3>
+          <p>Generation, editing, segmentation and audio over MCP.</p>
+        </li>
+        <li class="node" style="--c:#ff4fd8">
+          <span class="mono step">04 / Memory</span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="12" rx="16" ry="5"/><path d="M8 12v8c0 3 7 5 16 5s16-2 16-5v-8"/><path d="M8 20v8c0 3 7 5 16 5s16-2 16-5v-8"/><path d="M8 28v8c0 3 7 5 16 5s16-2 16-5v-8"/></svg>
+          <h3>Memory</h3>
+          <p>Characters, style and preferences stay consistent.</p>
+        </li>
+        <li class="node node-out" style="--c:#22d3ee">
+          <span class="mono step">05 / Video</span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="10" width="40" height="28" rx="4"/><path d="M20 18l10 6-10 6z"/><path d="M4 16h40M4 32h40"/></svg>
+          <h3>Video</h3>
+          <p>Multi-shot, edited and delivered end to end.</p>
+        </li>
+      </ol>
+
+      <aside class="note">
+        <span class="mono note-tag">Director's note · why it matters</span>
+        <p>A single video model handles one step well, yet real production chains understanding, generation, editing and review across many shots. Universal video agents treat existing models as tools and coordinate them with planning and memory, so one request can become a consistent multi-shot film while every intermediate step stays inspectable, editable and open.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="reel" id="reel" aria-labelledby="reel-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono sec-tag">Dailies</span>
+        <h2 id="reel-h">From the UniVA reel</h2>
+        <p class="sec-sub">Muted clips generated end to end by UniVA. They load only when they scroll into view.</p>
+      </div>
+    </div>
+    <div class="strip" tabindex="0" aria-label="UniVA result clips, scroll horizontally">
+      <div class="strip-track">
+        <figure class="clip">
+          <div class="frame"><video muted loop playsinline preload="none" poster="assets/reel/reel-dance.webp" data-src="https://pub-14cee93659e84d988ca8c347b0440150.r2.dev/videos/0722213503_I_want_to_generate_a_20-second_long_video_with_4_s.mp4"></video><span class="play" aria-hidden="true"></span></div>
+          <figcaption><span class="mono tag">Entity → Video</span>One dancer, four worlds: identity held across cyberpunk, ink, retro film and geometric scenes.</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="frame"><video muted loop playsinline preload="none" poster="assets/reel/reel-mood.webp" data-src="https://pub-14cee93659e84d988ca8c347b0440150.r2.dev/videos/0911121524.mp4"></video><span class="play" aria-hidden="true"></span></div>
+          <figcaption><span class="mono tag">Text → Video</span>A five-beat mood piece of a neon city in the rain, from puddle macro to dawn.</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="frame"><video muted loop playsinline preload="none" poster="assets/reel/reel-pottery.webp" data-src="https://pub-14cee93659e84d988ca8c347b0440150.r2.dev/videos/0827234548_A_cinematic_30-second_pottery_documentary_followin.mp4"></video><span class="play" aria-hidden="true"></span></div>
+          <figcaption><span class="mono tag">Text → Video</span>A 30-second pottery documentary, from wheel to kiln to the finished bowl.</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="frame"><video muted loop playsinline preload="none" poster="assets/reel/reel-ink.webp" data-src="https://pub-14cee93659e84d988ca8c347b0440150.r2.dev/videos/0829172505_Create_an_animated_short_film_in_traditional_Chine.mp4"></video><span class="play" aria-hidden="true"></span></div>
+          <figcaption><span class="mono tag">Video → Video</span>Plot and motion kept as-is, restyled as a Chinese ink painting.</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="frame"><video muted loop playsinline preload="none" poster="assets/reel/reel-bread.webp" data-src="https://pub-14cee93659e84d988ca8c347b0440150.r2.dev/videos/0722214643_Please_generate_a_20-second_advertising_video_base.mp4"></video><span class="play" aria-hidden="true"></span></div>
+          <figcaption><span class="mono tag">Text → Video</span>A four-shot bakery commercial built from a product brief.</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="frame"><video muted loop playsinline preload="none" poster="assets/reel/reel-story.webp" data-src="https://pub-14cee93659e84d988ca8c347b0440150.r2.dev/videos/0916141129_Create_a_professional_story_video_with_4_scenes__1.mp4"></video><span class="play" aria-hidden="true"></span></div>
+          <figcaption><span class="mono tag">Image → Story</span>One character image, four scenes of a working day with a consistent identity.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="wrap strip-foot mono">
+      <span>Scroll →</span>
+      <a href="https://univa.online/" target="_blank" rel="noopener">Full gallery on univa.online ↗</a>
+    </div>
+  </section>
+
+  <section class="works" id="works" aria-labelledby="works-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono sec-tag">Channels</span>
+        <h2 id="works-h">Works in the series</h2>
+      </div>
+
+      <article class="work" style="--c:#6a5cff">
+        <figure class="work-fig fig-light">
+          <img src="assets/works/univa-pipeline.webp" loading="lazy" width="1400" height="568" alt="UniVA architecture: a Plan agent and an Act agent with memory, calling MCP tool servers for video understanding, generation and editing.">
+        </figure>
+        <div class="work-body">
+          <div class="work-meta mono"><span class="ch">CH 01</span><span class="badge">arXiv 2025</span></div>
+          <h3>UniVA: Universal Video Agent towards Open-Source Next-Generation Video Generalist</h3>
+          <p>An open-source agent that unifies video understanding, segmentation, generation and editing tools behind a Plan–Act dual-agent design with multi-level memory, turning one request into long, consistent multi-shot video. It also introduces UniVA-Bench for agent-oriented video tasks.</p>
+          <div class="btns">
+            <a class="btn btn-solid" href="https://univa.online/" target="_blank" rel="noopener">Website</a>
+            <a class="btn btn-ghost" href="https://arxiv.org/abs/2511.08521" target="_blank" rel="noopener">Paper</a>
+            <a class="btn btn-ghost" href="https://github.com/UniVA-Verse/UniVA" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work" style="--c:#ff4fd8">
+        <figure class="work-fig">
+          <img src="assets/works/univa-skill-films.webp" loading="lazy" width="1200" height="675" alt="Four frames from short films made with UniVA-Skill: a neon alley, a cyber chase, a close-up of eyes and a figure with a sparkler in the snow.">
+        </figure>
+        <div class="work-body">
+          <div class="work-meta mono"><span class="ch">CH 02</span><span class="badge">Open source · 2026</span></div>
+          <h3>UniVA-Skill: Film Production via Coding Agents</h3>
+          <p>Brings UniVA to coding agents such as Codex and Claude Code: modular skills turn a request into a reviewable production plan, and once a human approves it, MCP media tools generate, edit and deliver the film with output checks. A local Web Studio adds timeline editing and MP4 export.</p>
+          <div class="btns">
+            <a class="btn btn-solid" href="https://univa-verse.github.io/Univa-Skill/" target="_blank" rel="noopener">Project</a>
+            <a class="btn btn-ghost" href="https://github.com/UniVA-Verse/Univa-Skill" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="standby" aria-label="More works coming">
+        <span class="bars" aria-hidden="true"></span>
+        <div>
+          <span class="mono ch">CH 03 · Standby</span>
+          <p>More universal video agents are in production. Follow <a href="https://github.com/UniVA-Verse" target="_blank" rel="noopener">github.com/UniVA-Verse</a> for new releases.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <img src="assets/logo.png" alt="" width="40" height="40">
+      <div>
+        <strong>UniVA-Verse</strong>
+        <span class="mono">Universal Video Agents</span>
+      </div>
+    </div>
+    <p class="contact">Contact: <a href="https://haofei.vip/" target="_blank" rel="noopener">Hao Fei</a> (haofei7419@gmail.com) · Zhengyang Liang (zyliang@smu.edu.sg) · Daoan Zhang (daoan.zhang@rochester.edu)</p>
+    <p class="links mono"><a href="https://github.com/UniVA-Verse" target="_blank" rel="noopener">GitHub</a> · <a href="https://univa.online/" target="_blank" rel="noopener">univa.online</a> · <a href="#top">Back to top ↑</a></p>
+    <p class="copy mono">© 2026 UniVA-Verse</p>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
